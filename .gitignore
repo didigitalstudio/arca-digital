@@ -1,0 +1,22 @@
+node_modules/
+.env
+.env.*
+*.env
+!.env.example
+.db/
+
+# Credenciales: nunca van al repositorio
+*.pem
+*.key
+*.csr
+*.crt
+*.cer
+*.pfx
+*.p12
+*.der
+*.cms
+tra.xml
+credenciales/
+
+.DS_Store
+.muestras/

@@ -1,0 +1,32 @@
+{
+  "name": "arca-digital",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Guía y módulo TypeScript para facturación electrónica argentina (ARCA, ex AFIP)",
+  "type": "module",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "arca:estado": "tsx scripts/estado.ts",
+    "ejemplo:emitir": "tsx --env-file=.env examples/emitir-homologacion.ts",
+    "ejemplo:pdf": "tsx examples/generar-pdf.ts",
+    "muestras": "MUESTRAS=1 vitest run src/pdf"
+  },
+  "dependencies": {
+    "asn1js": "3.1.0",
+    "pdf-lib": "1.17.1",
+    "pkijs": "3.4.3",
+    "qrcode": "1.5.4"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.3.0",
+    "@types/node": "^22",
+    "@types/qrcode": "1.5.6",
+    "tsx": "^4.22.4",
+    "typescript": "^5",
+    "vitest": "^4.1.8"
+  }
+}
