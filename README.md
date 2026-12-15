@@ -121,3 +121,7 @@ const resultado = await emitter.emit({ id, voucher, document });
 Las pruebas automáticas simulan las respuestas de ARCA. La conexión con los dos ambientes está verificada, pero **este módulo, en su versión actual, no emitió comprobantes reales en homologación**: hacelo con cada tipo que vayas a usar antes de salir a producción.
 
 La información está contrastada con el manual WSFEv1 v4.8 (01/12/2026) y revisada en diciembre de 2026. Las normas, los montos y los códigos cambian: verificá la [documentación oficial](https://www.arca.gob.ar/ws/documentacion/) y validá el criterio fiscal con un contador antes de emitir. Este proyecto no está afiliado a ARCA.
+
+## Licencia
+
+[MIT](LICENSE): podés usarlo, modificarlo y distribuirlo, también en proyectos comerciales, si conservás el aviso de copyright. Se entrega sin garantías.

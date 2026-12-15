@@ -2,6 +2,7 @@
   "name": "arca-digital",
   "version": "0.1.0",
   "private": true,
+  "license": "MIT",
   "description": "Guía y módulo TypeScript para facturación electrónica argentina (ARCA, ex AFIP)",
   "type": "module",
   "engines": {
